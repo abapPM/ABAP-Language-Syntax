@@ -31,7 +31,7 @@ A list of solutions that support the ABAP programming language typically with sy
 - Textpad ([home](https://www.textpad.com/), [abap](https://www.textpad.com/addons/syntax) or [abap](/src/textpad/abap.syn))
 - Textmate ([home](https://macromates.com/), based on Linguist)
 - Ace ([home](https://ace.c9.io/))
-- CodeMirror ([home](https://codemirror.net/), [abap](https://github.com/larshp/codemirror-abap))
+- CodeMirror ([home](https://codemirror.net/), [abap](https://github.com/larshp/codemirror-abap), [exercism](https://github.com/exercism/codemirror-lang-abap))
 - Confluence ([home](https://confluence.atlassian.com/doc/code-block-macro-139390.html), [abap](https://github.com/g-back/syntaxhighlighter-abap))
 - Notion ([home](https://notion.so]))
 - WordPress ([home](https://wordpress.org/plugins/code-block-pro/), [here](https://github.com/KevinBatdorf/code-block-pro))
